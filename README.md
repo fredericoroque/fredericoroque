@@ -1,4 +1,4 @@
-<h2 align="left">Olá 👋! Chamo-me Frederico e sou de Portugal!</h2>
+<h2 align="left">Olá 👋! Chamo-me Frederico e sou de Portugal!<br>Sou estudante na área de informática.</h2>
 
 ###
 
